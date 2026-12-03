@@ -430,6 +430,14 @@ await png(
   }),
   join(OUT, 'cards', 'fbc-auburn.png'),
 );
+await png(
+  plainCard({
+    eyebrow: 'BUILT IN THE LAB  ·  VOLUNTEER PROJECT',
+    title: 'Crestview Media Hub',
+    lines: ["The app my church's AV team runs its Sundays on: rota, swaps,", 'training and live cue calling. SvelteKit on Cloudflare Workers.'],
+  }),
+  join(OUT, 'cards', 'crestview-media-hub.png'),
+);
 work.forEach((p, i) => writeFileSync(join(OUT, 'work', `${p.slug}.svg`), workCard(p, i)));
 
 const pillImg = (dir, l) => {
