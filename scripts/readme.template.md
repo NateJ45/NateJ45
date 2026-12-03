@@ -27,6 +27,12 @@ Each card opens its case study on [the studio site](https://nixoncreativestudio.
 
 Most of these stand on the [**NCS Astro + Sanity Starter**](https://github.com/NateJ45/ncs-astro-sanity-starter): page-builder-first, live draft preview with click-to-edit on the page, a one-command brand reskin, and a registry of port cards that carries each fix from one site to the rest. The studio site itself is [here](https://github.com/NateJ45/nixoncreativestudio).
 
+## Built in the lab
+
+<a href="https://github.com/NateJ45/crestview-media-hub"><img src="assets/cards/crestview-media-hub.png" alt="Crestview Media Hub: the app my church's AV team runs its Sundays on" width="100%"></a>
+
+I run the Media Team at my church, so I built the team its own app. [**Crestview Media Hub**](https://github.com/NateJ45/crestview-media-hub) is a public recruiting site and a signed-in app for volunteers and coordinators: each person's Sundays, swaps and finding cover, checklists that still work offline, a training academy with courses and hands-on trainers for the sound desk, and a live mode that calls the cues during the service. The Google Sheet stays the master rota, synced both ways with signed requests, so Sundays still run if the app is down. SvelteKit and Svelte 5 on Cloudflare Workers, D1, R2 and a Durable Object for live updates, with over 300 test files behind it. How the rota came about is [in the journal](https://nixoncreativestudio.com/journal/church-av-rota-that-fills-its-own-gaps/).
+
 ## What changed
 
 Counted by the clients, and sourced in each case study.
